@@ -1,7 +1,7 @@
 ﻿> [!IMPORTANT]
 > <a href="https://sniparc.mosuzo.com/"><img src="https://sniparc.mosuzo.com/_astro/apple-touch-icon.C6XTi3Vw_1WrNIh.png" width="32" height="32" alt="SnipArc Logo"></a> **Move to SnipArc**
 >
-> **November 28, 2026** · Switch to **SnipArc**, our next-generation screenshot and annotation app. We’ll continue to maintain and improve it.
+> **December 1, 2026** · Switch to **SnipArc**, our next-generation screenshot and annotation app. We’ll continue to maintain and improve it.
 >
 > **[Download SnipArc](https://sniparc.mosuzo.com/)** · [Explore more from Mosuzo Studio](https://mosuzo.com/)
 
@@ -11,7 +11,7 @@
 
 A screenshot tool for Windows, macOS, and Linux with annotation, image pinning, offline OCR, image translation, screen recording, and GIF export.
 
-**Latest release v5.3.0** · Qt / C++ · About 40,000 GitHub downloads
+**Latest release v5.3.1** · Qt / C++ · About 40,000 GitHub downloads
 
 [Original project website](https://sunnycapturer.xmuli.tech/) · [GitHub Releases](https://github.com/XMuli/SunnyCapturer/releases) · [Project archive](https://screenshot-archive.xmuli.tech/sunnycapturer/) · [简体中文](README.zh_CN.md)
 
