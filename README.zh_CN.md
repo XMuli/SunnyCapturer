@@ -1,7 +1,7 @@
 ﻿> [!IMPORTANT]
 > <a href="https://sniparc.mosuzo.com/"><img src="https://sniparc.mosuzo.com/_astro/apple-touch-icon.C6XTi3Vw_1WrNIh.png" width="32" height="32" alt="SnipArc Logo"></a> **从这里迁移到 SnipArc**
 >
-> **2026.11.28** · 欢迎迁移到下一代截图与标注工具 **SnipArc**。我们会持续更新和维护 SnipArc，欢迎下载体验。
+> **2026.12.01** · 欢迎迁移到下一代截图与标注工具 **SnipArc**。我们会持续更新和维护 SnipArc，欢迎下载体验。
 >
 > **[下载 SnipArc](https://sniparc.mosuzo.com/)** · [探索 Mosuzo Studio 的更多作品](https://mosuzo.com/)
 
@@ -11,7 +11,7 @@
 
 适用于 Windows、macOS 和 Linux 的截图工具，支持标注、贴图、离线 OCR、图片翻译、录屏和 GIF 导出。
 
-**最新版本 v5.3.0** · Qt / C++ · GitHub 历史下载约 4 万次
+**最新版本 v5.3.1** · Qt / C++ · GitHub 历史下载约 4 万次
 
 [原项目官网](https://sunnycapturer.xmuli.tech/) · [GitHub Releases](https://github.com/XMuli/SunnyCapturer/releases) · [作品档案](https://screenshot-archive.xmuli.tech/sunnycapturer/) · [English](README.md)
 
